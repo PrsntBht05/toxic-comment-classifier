@@ -29,4 +29,3 @@ You must create a model which predicts a probability of each type of toxicity fo
 
 The dataset under CC0, with the underlying comment text being governed by Wikipedia's CC-SA-3.0
 
-For more details : https://www.kaggle.com/c/jigsaw-toxic-comment-classification-challenge/overview
